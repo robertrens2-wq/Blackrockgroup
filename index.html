@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Sydro | Anchoring Your Ideas</title>
-  <meta name="description" content="Sydro builds professional websites and custom apps for businesses in the UK and South Africa. Starter sites from €299. Bespoke app development scoped individually." />
+  <title>Sydro | Anchoring Your Ideas · Web Design &amp; App Development</title>
+  <meta name="description" content="Sydro builds professional websites and custom apps for businesses in the UK and South Africa. Bespoke app development scoped individually." />
   <meta name="keywords" content="Sydro, web design South Africa, app development South Africa, web design UK, website design Cape Town, app development London" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="/" />
@@ -12,13 +12,13 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="/" />
-  <meta property="og:title" content="Sydro | Web Design & App Development — London & Cape Town" />
+  <meta property="og:title" content="Sydro | Anchoring Your Ideas · Web Design &amp; App Development" />
   <meta property="og:description" content="Sydro is a digital services company building websites and custom apps for businesses in the United Kingdom and South Africa. Based in London, with our sister company Sydro Africa in Cape Town." />
   <meta property="og:site_name" content="Sydro" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Sydro | Web Design & App Development" />
+  <meta name="twitter:title" content="Sydro | Anchoring Your Ideas · Web Design &amp; App Development" />
   <meta name="twitter:description" content="Professional websites and bespoke apps for businesses in the UK and South Africa. Based in London, with our sister company Sydro Africa in Cape Town." />
 
   <!-- Structured Data -->
@@ -39,7 +39,6 @@
     },
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+34-637-246-330",
       "contactType": "customer service",
       "email": "info@sydro.co.uk"
     },
@@ -111,6 +110,8 @@
       transition: opacity 0.3s, color 0.3s;
     }
     .nav-links a:hover { opacity: 1; color: var(--gold); }
+    .nav-links a { white-space: nowrap; }
+    @media (max-width: 1150px) { .nav-links { gap: 1.4rem; } .nav-links a { letter-spacing: 0.1em; } }
 
     /* ── HERO ── */
     #hero {
@@ -335,6 +336,22 @@
       line-height: 1.6;
       margin: 0;
     }
+    .portfolio-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+    .portfolio-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid rgba(168,168,176,0.35);
+      border-radius: 6px;
+      color: var(--cream);
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .portfolio-link:hover, .portfolio-link:focus-visible { border-color: var(--gold); background: rgba(168,168,176,0.08); }
+    .portfolio-link svg { width: 15px; height: 15px; fill: currentColor; }
     @media (max-width: 500px) {
       .portfolio-card { flex-direction: column; }
       .portfolio-icon { width: 56px; height: 56px; }
@@ -678,7 +695,7 @@
     <ul class="nav-links">
       <li><a href="#portfolio">Portfolio</a></li>
       <li><a href="#services">Services</a></li>
-      <li><a href="#process">Process</a></li>
+      <li><a href="#process">How It Works</a></li>
       <li><a href="#partner">Partner</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -692,7 +709,7 @@
   <div class="mobile-menu" id="mobileMenu">
     <a href="#portfolio" onclick="toggleMenu()">Portfolio</a>
     <a href="#services" onclick="toggleMenu()">Services</a>
-    <a href="#process" onclick="toggleMenu()">Process</a>
+    <a href="#process" onclick="toggleMenu()">How It Works</a>
     <a href="#partner" onclick="toggleMenu()">Partner</a>
     <a href="#about" onclick="toggleMenu()">About</a>
     <a href="#contact" onclick="toggleMenu()">Contact</a>
@@ -724,17 +741,21 @@
     </div>
     <div class="portfolio-grid">
 
-      <a class="portfolio-card portfolio-card--live" href="https://crewcount.co.uk" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;">
-        <div class="portfolio-icon"><img src="crewcount-icon.png" alt="Crewcount"></div>
+      <div class="portfolio-card portfolio-card--live">
+        <div class="portfolio-icon"><img src="crewcount-icon.png?v=2" alt=""></div>
         <div class="portfolio-info">
           <div class="portfolio-name">Crewcount</div>
           <div class="portfolio-tag">Maritime · Galley Management</div>
           <p class="portfolio-desc">A crew sign-on/sign-off management system built for the superyacht industry. Built to support ISM and ISPS record-keeping, including muster lists and visitor logs, for vessels flagged in places such as the Marshall Islands and the Cayman Islands. Each vessel remains responsible for its own compliance. Includes an integrated galley management module — tracking crew numbers, visitor counts, and individual dietary requirements and allergens, so the chef knows exactly who's on board and what they need before anyone sits down.</p>
+          <div class="portfolio-links">
+            <a class="portfolio-link" href="https://crewcount.co.uk" target="_blank" rel="noopener noreferrer">crewcount.co.uk</a>
+            <a class="portfolio-link" href="https://apps.apple.com/gb/app/crewcount/id6841872165" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.61 2.79-.41 6.91 1.15 9.17.77 1.1 1.68 2.34 2.87 2.3 1.16-.05 1.59-.74 2.99-.74 1.39 0 1.79.74 3 .72 1.24-.02 2.03-1.12 2.78-2.23.88-1.28 1.24-2.52 1.26-2.58-.03-.01-2.42-.93-2.46-3.7zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>Download on the App Store</a>
+          </div>
         </div>
-      </a>
+      </div>
 
       <div class="portfolio-card">
-        <div class="portfolio-icon"><img src="MICASA.png" alt="MICASA"></div>
+        <div class="portfolio-icon"><img src="MICASA.png" alt=""></div>
         <div class="portfolio-info">
           <div class="portfolio-name">MICASA</div>
           <div class="portfolio-tag">Property · Development · Live, private to residents</div>
@@ -743,7 +764,7 @@
       </div>
 
       <div class="portfolio-card portfolio-card--dev">
-        <div class="portfolio-icon"><img src="GOLD WATCH.png" alt="Gold Watch"></div>
+        <div class="portfolio-icon"><img src="GOLD WATCH.png" alt=""></div>
         <div class="portfolio-info">
           <div class="portfolio-name">Gold Watch</div>
           <div class="portfolio-tag">Finance · Trading · In development</div>
@@ -754,7 +775,7 @@
 
       <!-- HIDDEN: Crewlink — temporarily removed until ready to reveal
       <div class="portfolio-card portfolio-card--dev">
-        <div class="portfolio-icon"><img src="crewlink-icon.png" alt="Crewlink"></div>
+        <div class="portfolio-icon"><img src="crewlink-icon.png" alt=""></div>
         <div class="portfolio-info">
           <div class="portfolio-name">Crewlink</div>
           <div class="portfolio-tag">Under development</div>
@@ -765,7 +786,7 @@
 
       <!-- HIDDEN: Anchor — temporarily removed until ready to reveal
       <div class="portfolio-card portfolio-card--dev">
-        <div class="portfolio-icon"><img src="ANCHOR.png" alt="Anchor"></div>
+        <div class="portfolio-icon"><img src="ANCHOR.png" alt=""></div>
         <div class="portfolio-info">
           <div class="portfolio-name">Anchor</div>
           <div class="portfolio-tag">Maritime · Operations</div>
@@ -977,7 +998,7 @@
       appImages.crewlink = crewlinkImg;
 
       const crewcountImg = new Image();
-      crewcountImg.src = 'crewcount-icon.png';
+      crewcountImg.src = 'crewcount-icon.png?v=2';
       appImages.crewcount = crewcountImg;
 
       [['anchor', 'ANCHOR.png'], ['goldwatch', 'GOLD WATCH.png'], ['latorre', 'MICASA.png']].forEach(([key, file]) => {
