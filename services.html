@@ -72,7 +72,7 @@
   }
   </script>
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -90,7 +90,7 @@
     body {
       background: var(--white);
       color: var(--black);
-      font-family: 'Inter', sans-serif;
+      font-family: 'Barlow', sans-serif;
       font-weight: 400;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
@@ -481,12 +481,12 @@
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
     .form-group { display: flex; flex-direction: column; gap: 0.5rem; }
     .form-label { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
-    .form-input, .form-textarea, .form-select { background: transparent; border: none; border-bottom: 1.5px solid var(--border); padding: 0.8rem 0; color: var(--black); font-family: 'Inter', sans-serif; font-size: 0.95rem; font-weight: 400; outline: none; transition: border-color 0.25s; width: 100%; }
+    .form-input, .form-textarea, .form-select { background: transparent; border: none; border-bottom: 1.5px solid var(--border); padding: 0.8rem 0; color: var(--black); font-family: 'Barlow', sans-serif; font-size: 0.95rem; font-weight: 400; outline: none; transition: border-color 0.25s; width: 100%; }
     .form-input:focus, .form-textarea:focus, .form-select:focus { border-color: var(--black); }
     .form-textarea { resize: none; height: 100px; }
     .form-select { cursor: pointer; }
 
-    .form-submit { display: inline-flex; align-items: center; gap: 0.8rem; padding: 1.1rem 2.5rem; background: var(--black); color: var(--white); border: none; font-family: 'Inter', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; align-self: flex-start; transition: background 0.22s, transform 0.2s; }
+    .form-submit { display: inline-flex; align-items: center; gap: 0.8rem; padding: 1.1rem 2.5rem; background: var(--black); color: var(--white); border: none; font-family: 'Barlow', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; align-self: flex-start; transition: background 0.22s, transform 0.2s; }
     .form-submit:hover { background: #1a1a1a; transform: translateY(-1px); }
     .form-submit svg { transition: transform 0.22s; }
     .form-submit:hover svg { transform: translateX(3px); }
@@ -545,6 +545,17 @@
       .process-steps { grid-template-columns: 1fr; }
       .hero-bottom { flex-direction: column; align-items: flex-start; }
     }
+
+    /* ── SITE FONTS: match the home page (Cormorant Garamond headings, Barlow body) ── */
+    .hero-headline, .section-headline, .contact-headline {
+      font-family: 'Cormorant Garamond', serif; font-weight: 400; letter-spacing: -0.01em;
+    }
+    .nav-brand-name, .footer-brand, .service-name, .number-value, .pricing-amount,
+    .pricing-addon-value, .starter-setup-price, .starter-plan-name, .starter-plan-price,
+    .principle-name, .process-step-num, .process-step-name {
+      font-family: 'Cormorant Garamond', serif; font-weight: 600; letter-spacing: 0;
+    }
+    .nav-brand-name, .footer-brand { letter-spacing: 0.12em; }
   </style>
 </head>
 <body>
